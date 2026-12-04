@@ -146,7 +146,7 @@ h1 {
 }
 
 .muted {
-  color: var(--line);
+  color: var(--ink);
 }
 
 .meta {
@@ -184,7 +184,7 @@ h1 {
 }
 
 .da {
-  color: var(--line);
+  color: var(--ink);
 }
 
 footer {
@@ -221,7 +221,12 @@ footer a:focus-visible {
   body {
     background-image: none;
   }
-
+  .da {
+    color: var(--line);
+  }
+  .muted {
+    color: var(--line);
+  }
   .background-video {
     display: block;
     position: fixed;
